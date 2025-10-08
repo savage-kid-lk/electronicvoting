@@ -78,7 +78,7 @@ public class UareUSampleJava
             if (null == m_reader) {
                 MessageBox.Warning("Reader is not selected");
             } else {
-                Enrollment.Run(m_reader);
+                EnrollmentGUI.Run(m_reader);
             }
         } else if (e.getActionCommand().equals(ACT_EXIT)) {
             m_dlgParent.setVisible(false);
